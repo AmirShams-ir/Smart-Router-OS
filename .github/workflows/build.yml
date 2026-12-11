@@ -1,13 +1,6 @@
 name: Build Smart-Net OpenWrt
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/build.yml"
-      - "config/**"
-      - "files/**"
-      - "scripts/**"
 permissions:
   contents: read
 concurrency:
