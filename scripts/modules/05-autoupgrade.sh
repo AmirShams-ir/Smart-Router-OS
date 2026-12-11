@@ -1,5 +1,5 @@
 #!/bin/sh
-# Smart-Net: autoupdate.
+# Smart-Net: autoupdate essential packages.
 
 set -eu
 
