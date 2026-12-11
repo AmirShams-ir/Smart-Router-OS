@@ -28,6 +28,7 @@ MODULES="
 07-docker.sh
 08-webhosting.sh
 09-node-runtime.sh
+10-net-drive.sh
 "
 
 log() {
