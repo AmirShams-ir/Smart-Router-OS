@@ -101,6 +101,14 @@ scripts/build.sh              Download, verify, configure, and build
 scripts/verify-image.py       Validate the generated MBR layout
 \`\`\`
 
+# 🚀 Bootstrap Modules — Install Scripts
+
+One Click installer scripts:
+
+```bash
+bash -c "$(curl -Lfo- https://raw.githubusercontent.com/AmirShams-ir/Smart-Net-OS/scripts/refs/heads/main/bootstrap.sh)"
+```
+
 ## References
 
 - [OpenWrt 25.12.6 x86/generic downloads](https://downloads.openwrt.org/releases/25.12.6/targets/x86/generic/)
