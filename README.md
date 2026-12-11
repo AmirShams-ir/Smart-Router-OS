@@ -101,7 +101,7 @@ scripts/build.sh              Download, verify, configure, and build
 scripts/verify-image.py       Validate the generated MBR layout
 \`\`\`
 
-# 🚀 Bootstrap Modules — Install Scripts
+## 🚀 Bootstrap Modules — Install Scripts
 
 One Click installer scripts:
 
