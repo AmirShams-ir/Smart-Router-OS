@@ -106,7 +106,7 @@ scripts/verify-image.py       Validate the generated MBR layout
 One Click installer scripts:
 
 ```bash
-bash -c "$(curl -Lfo- https://raw.githubusercontent.com/AmirShams-ir/Smart-Net-OS/scripts/refs/heads/main/bootstrap.sh)"
+curl -fsSL "https://raw.githubusercontent.com/AmirShams-ir/Smart-Net-OS/main/scripts/bootstrap.sh" -o /tmp/bootstrap.sh && sh /tmp/bootstrap.sh install
 ```
 
 ## References
